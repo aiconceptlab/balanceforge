@@ -1,0 +1,21 @@
+My fastest car lost 9,805 out of 10,000 duels. Would you still pick it? 🏁
+
+I built BalanceForge with Codex to find out if I could fix a broken game without making every car feel the same.
+
+Atlas is a heavyweight. Flux is a sprinter that fires three times as often. I locked health, speed, armour and timing. The optimiser could change just one thing per car — pulse power.
+
+After 100,000 training battles and four adjustments, I ran both versions against the same 100,000 fresh scenarios each.
+
+The Atlas vs Flux rematch?
+🟠 Atlas won 5,006
+🟢 Flux won 4,994
+
+Across all ten matchups, the worst split was 51.54% to 48.46%.
+
+Your turn. Pick a winner, replay the same duel with different stats, or tune all five cars and run 100,000 battles right in your browser. Can you get every matchup closer to 50%?
+
+These are simulated bot battles. Human playtesting is a different challenge.
+
+Comment “CODE” to get the link.
+
+#GameDev #GameDesign #IndieDev #ThreeJS #AIConceptLab

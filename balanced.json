@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Atlas",
+    "role": "Heavy",
+    "color": "#ff762e",
+    "hp": 165,
+    "speed": 40,
+    "armour": 20,
+    "ability": "Nova",
+    "period": 6,
+    "power": 23.884
+  },
+  {
+    "name": "Flux",
+    "role": "Sprinter",
+    "color": "#36ebe3",
+    "hp": 92,
+    "speed": 98,
+    "armour": 5,
+    "ability": "Spark",
+    "period": 2,
+    "power": 13.338
+  },
+  {
+    "name": "Vega",
+    "role": "All-rounder",
+    "color": "#b799ff",
+    "hp": 130,
+    "speed": 66,
+    "armour": 12,
+    "ability": "Arc",
+    "period": 4,
+    "power": 20.117
+  },
+  {
+    "name": "Bolt",
+    "role": "Skirmisher",
+    "color": "#ffdc45",
+    "hp": 110,
+    "speed": 84,
+    "armour": 8,
+    "ability": "Surge",
+    "period": 3,
+    "power": 17.35
+  },
+  {
+    "name": "Rift",
+    "role": "Bruiser",
+    "color": "#ff5489",
+    "hp": 148,
+    "speed": 52,
+    "armour": 16,
+    "ability": "Echo",
+    "period": 5,
+    "power": 22.378
+  }
+]
